@@ -2,6 +2,7 @@ import AnimatedHeading from './AnimatedHeading'
 import FadeIn from './FadeIn'
 import NetworkBackground from './NetworkBackground'
 import CountUp from './CountUp'
+import { FIRM_USERS_TEXT, FIRM_USERS_TILE, TEAM_SIZE } from '../data/firmStats'
 
 export default function HeroSection() {
   return (
@@ -62,7 +63,7 @@ export default function HeroSection() {
         <FadeIn delay={1100} duration={900}>
           <p className="text-gray-400 text-base md:text-lg mb-8 max-w-2xl leading-relaxed">
             25 years of progressive ownership across enterprise infrastructure and service delivery at a
-            700-user national IP law firm — network, identity, and cloud across 7 offices, plus leadership
+            national IP law firm of {FIRM_USERS_TEXT} users — network, identity, and cloud across 7 offices, plus leadership
             of the firm's support organization.
           </p>
         </FadeIn>
@@ -89,9 +90,9 @@ export default function HeroSection() {
         <FadeIn delay={1700} duration={900}>
           <div className="flex flex-wrap gap-8 mt-12 pt-8 border-t border-white/10">
             {[
-              { value: '700', label: 'User Enterprise' },
+              { value: FIRM_USERS_TILE, label: 'Users Supported' },
               { value: '7', label: 'National Offices' },
-              { value: '5', label: 'Person Team Led' },
+              { value: String(TEAM_SIZE), label: 'Person Team Led' },
               { value: '25+', label: 'Years Experience' },
             ].map((s) => (
               <div key={s.label}>

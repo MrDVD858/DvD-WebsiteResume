@@ -1,4 +1,5 @@
 import { FolderLock, Layers } from 'lucide-react'
+import { FIRM_USERS_TEXT, TEAM_SIZE } from '../data/firmStats'
 
 // Knobbe brand blue: #1B5EA6
 const KNOBBE_BLUE = '#1B5EA6'
@@ -10,17 +11,19 @@ const experience = [
     companyUrl: 'https://www.knobbe.com/',
     period: 'Jan 2026 \u2013 Present',
     type: 'Dual Role \u00b7 Remote \u00b7 Full-time',
-    desc: 'Promoted to a dual role holding accountability for enterprise network, identity, cloud, and security infrastructure alongside leadership of the firm\u2019s 5-person Systems Support organization. Sole enterprise administrator for iManage Cloud v2, including ethical wall governance. Final escalation authority for the support team.',
+    desc: `Promoted to a dual role holding accountability for enterprise network, identity, cloud, and security infrastructure alongside leadership of the firm\u2019s ${TEAM_SIZE}-person Systems Support organization. Sole enterprise administrator for iManage Cloud v2, including ethical wall governance. Final escalation authority for the support team.`,
     bullets: [
-      'Lead and develop a 5-person Systems Support team; serve as final escalation authority and technical liaison between support operations, infrastructure, and firm leadership',
+      `Lead and develop a ${TEAM_SIZE}-person Systems Support team; serve as final escalation authority and technical liaison between support operations, infrastructure, and firm leadership`,
+      'Hired the team\u2019s newest Helpdesk technician, growing the team from five to six',
       'Own FreshService ITSM as platform administrator \u2014 led selection and implementation to replace the firm\u2019s legacy ticketing platform, and configured role-based technician permissions and rotation-based ticket assignment to distribute workload equitably',
       'Assumed the full infrastructure and application portfolio of a departing systems administrator with no service interruption and no added headcount \u2014 S2D cluster, Relativity, and the endpoint security stack',
       'Sole enterprise administrator for iManage Cloud v2 \u2014 workspace governance, Security Policy Manager, and ethical wall administration enforcing client-matter confidentiality screens firm-wide',
       'Leading the transition from a domain-joined estate to Entra ID device management, spearheading a partner laptop pilot that removes personally-owned machines from the network',
       'Leading consolidation of remote access from dual VPN clients to a single Palo Alto GlobalProtect platform, timed to the Cisco AnyConnect renewal',
-      'Own identity lifecycle firm-wide \u2014 AD security and distribution groups, Exchange Online across 795 mailboxes, and multi-platform deprovisioning across AD, iManage, and Adobe',
+      `Own identity lifecycle firm-wide \u2014 AD security and distribution groups, Exchange Online for ${FIRM_USERS_TEXT} users plus shared mailboxes, and multi-platform deprovisioning across AD, iManage, and Adobe`,
       'Administer Mimecast, Darktrace, and SysxSense; perform endpoint privilege administration within CyberArk EPM across 738 managed endpoints',
       'Authored infrastructure runbooks and operations documentation, enabling team-wide support of systems previously dependent on a single administrator',
+      'Selected in 2026 for the firm’s AI Subcommittee and Technology Committee, contributing an infrastructure and operations perspective',
     ],
     tags: ['Team Leadership', 'ITSM Implementation', 'iManage Cloud v2', 'Ethical Walls', 'Entra ID', 'GlobalProtect', 'Identity Lifecycle'],
   },
@@ -30,7 +33,7 @@ const experience = [
     companyUrl: 'https://www.knobbe.com/',
     period: '2009 \u2013 Dec 2025',
     type: 'Remote \u00b7 Full-time',
-    desc: 'Senior infrastructure owner for a 700-user national law firm. Led the multi-year document management modernization, the network refresh cycle, the move to Microsoft cloud identity, and the automation program \u2014 while delivering trial and relocation infrastructure nationwide.',
+    desc: `Senior infrastructure owner for a national law firm of ${FIRM_USERS_TEXT} users. Led the multi-year document management modernization, the network refresh cycle, the move to Microsoft cloud identity, and the automation program \u2014 while delivering trial and relocation infrastructure nationwide.`,
     bullets: [
       'Led a four-phase document management modernization \u2014 file shares \u2192 on-premise iManage \u2192 iManage Cloud \u2192 Cloud v2 \u2014 executing each cutover Friday to Sunday with users operational Monday morning',
       'Automated iManage workspace administration via PowerShell and REST API, replacing a five-year manual process \u2014 bulk restructuring of hundreds of documents per request went from days to minutes',
@@ -89,7 +92,7 @@ export default function ExperienceSection() {
           <FolderLock size={30} strokeWidth={1.5} style={{ color: '#00D4FF' }} className="flex-shrink-0" />
           <div className="flex-1">
             <p className="text-white font-semibold text-lg mb-1" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              Sole iManage DMS Administrator — 700 Users
+              Sole iManage DMS Administrator — {FIRM_USERS_TEXT.replace(/^./, (c) => c.toUpperCase())} Users
             </p>
             <p className="text-gray-400 text-sm leading-relaxed">
               One of the rarest skill sets in legal IT. Full lifecycle ownership of iManage Cloud v2 across the entire firm —

@@ -1,6 +1,7 @@
+import { LAST_UPDATED } from '../data/firmStats'
+
 export default function Footer() {
   const year = new Date().getFullYear()
-  const month = new Date().toLocaleString('default', { month: 'long' })
 
   return (
     <footer className="py-8 px-6 border-t border-white/5">
@@ -11,7 +12,7 @@ export default function Footer() {
         <p className="text-gray-400 text-sm text-center">
           © {year} De Van Do · San Diego, CA
           <span className="mx-2 text-gray-600">·</span>
-          <span className="text-gray-400">Updated {month} {year}</span>
+          <span className="text-gray-400">Updated {LAST_UPDATED}</span>
         </p>
         <a href="https://linkedin.com/in/de-van-do-68a89825b/" target="_blank" rel="noreferrer"
           className="text-sm text-gray-500 hover:text-white transition-colors">

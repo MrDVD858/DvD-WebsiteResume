@@ -1,4 +1,5 @@
 import { MapPin, Briefcase, GraduationCap, Scale, Laptop } from 'lucide-react'
+import { FIRM_USERS_TEXT, TEAM_SIZE } from '../data/firmStats'
 
 // Knobbe brand blue: #1B5EA6 (matched from their site)
 const KNOBBE_BLUE = '#1B5EA6'
@@ -34,9 +35,9 @@ export default function AboutSection() {
             25 years.<br />Every layer of IT.
           </h2>
           <p className="text-gray-400 leading-relaxed mb-4">
-            I own enterprise infrastructure and service delivery for a 700-user national IP law
-            firm across 7 U.S. offices — network, identity, cloud, virtualization, and security —
-            while leading the 5-person team that supports it. I started as a Systems Support
+            I own enterprise infrastructure and service delivery for a national IP law firm of
+            {' '}{FIRM_USERS_TEXT} users across 7 U.S. offices — network, identity, cloud, virtualization,
+            and security — while leading the {TEAM_SIZE}-person team that supports it. I started as a Systems Support
             Technician in 2001 and moved through four roles to get here, taking on more scope at
             each step rather than more of the same work.
           </p>

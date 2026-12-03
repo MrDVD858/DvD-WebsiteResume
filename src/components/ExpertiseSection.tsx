@@ -1,4 +1,5 @@
 import { Network, Cloud, FolderLock, Scale, ShieldCheck, Users, Server, Terminal, Search } from 'lucide-react'
+import { FIRM_USERS_TEXT, TEAM_SIZE } from '../data/firmStats'
 
 const skills = [
   {
@@ -10,13 +11,13 @@ const skills = [
   {
     icon: Cloud,
     title: 'Cloud & Identity',
-    desc: 'Exchange Online across 795 mailboxes (560 user, 235 shared), Entra ID, Intune, and Active Directory — plus full identity lifecycle: group administration, delegation, and multi-platform deprovisioning of departing personnel.',
+    desc: `Exchange Online for ${FIRM_USERS_TEXT} users plus shared mailboxes, Entra ID, Intune, and Active Directory — plus full identity lifecycle: group administration, delegation, and multi-platform deprovisioning of departing personnel.`,
     tags: ['Entra ID', 'Exchange Online', 'Intune', 'Identity Lifecycle', 'Deprovisioning'],
   },
   {
     icon: FolderLock,
     title: 'iManage DMS',
-    desc: 'Sole enterprise administrator for 700 users — workspace governance, Security Policy Manager, and ethical wall administration, owning technical enforcement of client-matter confidentiality screens firm-wide.',
+    desc: `Sole enterprise administrator for ${FIRM_USERS_TEXT} users — workspace governance, Security Policy Manager, and ethical wall administration, owning technical enforcement of client-matter confidentiality screens firm-wide.`,
     tags: ['iManage Cloud v2', 'SPM', 'Ethical Walls', 'Access Governance'],
   },
   {
@@ -34,7 +35,7 @@ const skills = [
   {
     icon: Users,
     title: 'Team & IT Leadership',
-    desc: 'Lead and develop a 5-person Systems Support team as final escalation authority. Own FreshService ITSM as platform administrator \u2014 led selection and implementation, and configured role-based technician permissions and rotation-based ticket assignment to distribute workload equitably.',
+    desc: `Lead and develop a ${TEAM_SIZE}-person Systems Support team as final escalation authority. Own FreshService ITSM as platform administrator \u2014 led selection and implementation, and configured role-based technician permissions and rotation-based ticket assignment to distribute workload equitably.`,
     tags: ['Team Leadership', 'ITSM Platform Owner', 'FreshService', 'Escalation Authority'],
   },
   {

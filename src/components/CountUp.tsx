@@ -24,10 +24,11 @@ interface CountUpProps {
 export default function CountUp({ value, duration = 1400, className, style }: CountUpProps) {
   const ref = useRef<HTMLParagraphElement>(null)
 
-  // Split "25+" into 25 and "+". The regex captures leading digits; anything
-  // left over (a "+", a "%", nothing at all) becomes the suffix.
+  // Split "~600" or "25+" into prefix, number, and suffix. Anything before the
+  // digits (a "~") is the prefix; anything after (a "+", a "%") is the suffix.
   const target = parseInt(value.replace(/\D/g, ''), 10) || 0
-  const suffix = value.replace(/[\d]/g, '')
+  const prefix = value.match(/^\D*/)?.[0] ?? ''
+  const suffix = value.replace(/^\D*\d+/, '')
 
   // Start at the target when motion is reduced, so nothing ever animates.
   const prefersReducedMotion =
@@ -76,6 +77,7 @@ export default function CountUp({ value, duration = 1400, className, style }: Co
 
   return (
     <p ref={ref} className={className} style={style}>
+      {prefix}
       {display}
       {suffix}
     </p>

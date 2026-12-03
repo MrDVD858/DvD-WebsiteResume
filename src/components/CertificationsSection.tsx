@@ -1,4 +1,4 @@
-import { Check, Clock, RefreshCw } from 'lucide-react'
+import { Check, Clock } from 'lucide-react'
 
 const activeCerts = [
   {
@@ -43,21 +43,6 @@ const additionalCerts = [
     logo: 'https://images.credly.com/size/340x340/images/2030e43f-8003-4d4b-9630-847add403c87/image.png',
     credlyUrl: null,
     color: '#00A850',
-  },
-]
-
-const inProgressCerts = [
-  {
-    name: 'Microsoft AZ-104: Azure Administrator',
-    issuer: 'Microsoft',
-    color: '#0078D4',
-    logo: 'https://images.credly.com/size/340x340/images/336eebfc-0ac3-4553-9a67-b402f491f185/azure-administrator-associate-600x600.png',
-  },
-  {
-    name: 'Cisco CCNA',
-    issuer: 'Cisco',
-    color: '#1BA0D7',
-    logo: 'https://images.credly.com/size/340x340/images/683783d8-eaac-4cf3-a14d-11bd8a36321d/ccna_600.png',
   },
 ]
 
@@ -142,43 +127,10 @@ export default function CertificationsSection() {
           <p className="text-xs text-gray-500 tracking-widest uppercase mb-1">Additional Credentials</p>
           <p className="text-xs text-gray-400 mb-4">Knowledge verified · Renewal planned where applicable</p>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {additionalCerts.map((c) => (
             <CertCard key={c.name} cert={c} status="expired" />
           ))}
-        </div>
-
-        {/* ── In Progress ── */}
-        <div className="reveal skill-card" style={{ borderColor: 'rgba(255,200,0,0.25)', background: 'rgba(255,200,0,0.03)' }}>
-          <div className="flex flex-wrap items-center gap-6">
-            <div className="flex gap-4">
-              {inProgressCerts.map((c) => (
-                <div key={c.name} className="flex items-center gap-3">
-                  <div className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-lg overflow-hidden"
-                    style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.08)' }}>
-                    <img src={c.logo} alt={c.name} className="w-8 h-8 object-contain"
-                      onError={(e) => {
-                        const t = e.currentTarget as HTMLImageElement
-                        t.style.display = 'none'
-                        t.parentElement!.innerHTML = `<span style="font-size:13px;font-weight:700;color:${c.color}">${c.issuer.slice(0,2)}</span>`
-                      }}
-                    />
-                  </div>
-                  <div>
-                    <p className="text-white text-xs font-medium" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>{c.name}</p>
-                    <p className="text-xs" style={{ color: c.color }}>{c.issuer}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-            <div className="flex-1">
-              <p className="text-gray-400 text-sm">Currently pursuing AZ-104 &amp; CCNA — deepening cloud and networking credentials to complement 25 years of enterprise infrastructure expertise.</p>
-            </div>
-            <span className="text-xs px-4 py-2 rounded-full flex-shrink-0 inline-flex items-center gap-1.5"
-              style={{ background: 'rgba(255,200,0,0.08)', color: '#FFC800', border: '1px solid rgba(255,200,0,0.25)' }}>
-              <RefreshCw size={13} strokeWidth={2} /> In Progress
-            </span>
-          </div>
         </div>
 
       </div>
