@@ -32,4 +32,4 @@ The old components are retained for reference, not rendered in v2.
 ## Maintaining the portfolio
 Edit `src/data/portfolio.ts` for capability areas, project case studies, career roles and credential dates. Project case studies separate delivered work and ongoing initiatives. Fonts are self-hosted in `public/fonts` under their included OFL licenses.
 
-See `CHANGELOG.md` and `DESIGN_GUIDE.md` for design and release notes. Treat the existing resume and repository history separately when reviewing public disclosures.
+See `CHANGELOG.md` and `DESIGN_GUIDE.md` for design and release notes. The downloadable resume is the public-facing leadership version; maintain any more detailed application version separately. Review historical repository content separately from the current site.

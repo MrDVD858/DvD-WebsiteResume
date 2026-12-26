@@ -8,4 +8,6 @@
 - Added locally hosted variable fonts with their licenses, canonical URL, descriptive social metadata and ProfilePage/Person structured data.
 - Added mobile portrait layout and responsive grid adjustments.
 
-The main branch and existing resume are unchanged. Old components remain available as reference; they are not rendered by the redesign.
+- Replaced the downloadable resume with a two-page public-facing leadership resume, retaining documented career outcomes and generalizing detailed operational information.
+
+The main branch is unchanged. Old components and historical commits remain available as reference; they are not rendered by the redesign.
