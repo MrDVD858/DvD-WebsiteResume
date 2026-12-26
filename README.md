@@ -28,3 +28,8 @@ The generated output is in `dist/`. Keep production deployment restricted to the
 - `DESIGN_GUIDE.md`: content and design guidelines.
 
 The old components are retained for reference, not rendered in v2.
+
+## Maintaining the portfolio
+Edit `src/data/portfolio.ts` for capability areas, project case studies, career roles and credential dates. Project case studies separate delivered work and ongoing initiatives. Fonts are self-hosted in `public/fonts` under their included OFL licenses.
+
+See `CHANGELOG.md` and `DESIGN_GUIDE.md` for design and release notes. Treat the existing resume and repository history separately when reviewing public disclosures.
