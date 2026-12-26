@@ -1,5 +1,13 @@
 # Changelog
 
+## Redesign v2.1 — editorial development (December 2026)
+- Replaced the navy hero, decorative cards and generic headlines with a warm editorial visual identity, large serif name and original existing portrait.
+- Added self-hosted, licensed Newsreader for headlines and retained Inter for body text.
+- Prioritized project outcomes and redesigned the work, expertise, career and credentials sections as clean editorial lists.
+- Rewrote introduction and project descriptions in a more direct first-person voice; preserved verified facts, ongoing status, links, anchors and public résumé.
+- Retained responsive navigation, accessible disclosures and reduced-motion support.
+- Production main was left untouched; working branch is redesign/v2.1.
+
 ## Redesign v2 — development (December 2026)
 - Replaced the animated network-globe landing page with a portrait-led IT infrastructure and operations leadership portfolio.
 - Added six project case studies, including outcome-focused featured projects, with clearly labeled ongoing work.
@@ -10,4 +18,4 @@
 
 - Replaced the downloadable resume with a two-page public-facing leadership resume, retaining documented career outcomes and generalizing detailed operational information.
 
-The main branch is unchanged. Old components and historical commits remain available as reference; they are not rendered by the redesign.
+At the time of v2 development, the main branch was unchanged. V2 was subsequently released. Old components and historical commits remain available as reference; they are not rendered by the redesign.

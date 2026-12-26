@@ -1,20 +1,21 @@
-# devando.dev: redesign v2
+# devando.dev — v2.1 editorial direction
 
-## Design direction
-Professional IT leadership portfolio. Preserve De Van Do's official title, existing portrait, and contact destinations. Use the approved public-facing resume. Use a restrained midnight navy / blue hero and alternating white/light-slate content sections. Typography: Manrope headings and Inter body text with system fallbacks.
+## Design
 
-## Content principles
-- Lead with career scope, team development and business outcomes.
-- Use approved career facts; omit granular infrastructure capacities, internal configurations and security inventories from the new rendered site.
-- Clearly separate delivered work from ongoing initiatives and current credentials from previously held certifications.
-- Do not publish additional employer, client, or project information without review.
+A personal portfolio for an experienced IT practitioner and manager, rather than a technology product homepage. Keep the actual name and professional portrait prominent, with the official title immediately below.
 
-## Development and review
-The redesign uses the existing React/TypeScript/Vite stack and assets. The previous components remain in the repository for reference, but are no longer rendered by App.tsx.
-Run `npm ci`, `npm run dev`, and `npm run build` before deployment. Review small and large screens, keyboard navigation, download and contact links, and credential wording. Do not merge to main until the design and hosting/deployment rules are approved. The current downloadable resume has been updated for public use; historical repository content is unchanged.
+- Palette: warm paper (#f8f6f0), dark ink (#202b27), muted forest (#2d5b4b), subtle sage and thin rules.
+- Typography: self-hosted Newsreader (editorial headlines and results) and Inter (body, navigation, project details), with system fallbacks. Newsreader is distributed under its included OFL license; the Latin weight-variable font uses 200–800.
+- Layout: portrait-led introduction, four plain-text career facts, featured work with an oversized metric, compact additional initiatives, a contrasting personal biography, expertise index, career history, credentials and contact. No generic icon sets, gradients, decorative badges, synthetic imagery or repeated card grid.
+- Use plain first-person writing in the introduction and project descriptions. Preserve factual titles, dates and outcomes; distinguish delivered work from ongoing initiatives.
+- Maintain anchors, links and accessible native disclosures. Use stable spacing, responsive type, meaningful headings and visible keyboard focus.
 
-## Responsive and accessibility details
-The desktop hero uses a large existing portrait; phone-size screens use a compact portrait and identity block before the headline. Case studies and career responsibilities use native expandable details so information is available without filling the initial page. Navigation supports Escape, outside-click dismissal, and section focus on mobile. Font files are self-hosted with licenses, with local system fallbacks. Do not use generic credential badge links as personal verification. Add individual verification URLs only when supplied and checked.
+## Development
+
+React, TypeScript and Vite are unchanged. Edit `src/data/portfolio.ts` for projects, expertise, roles and credentials. Shared firm metrics remain in `src/data/firmStats.ts`. The existing portrait and public-facing résumé remain unchanged. Historical components remain in the repository but are not rendered.
+
+The editorial direction was implemented directly in code. Figma was not required for the implementation. The design is original, using general editorial principles rather than reproducing a reference site.
 
 ## Before production
-Review any future resume edits for public disclosure risks; retain contact and technical details appropriate for an individual application separately. Confirm the production branch and preview-deployment settings at the hosting provider. Review content and certification status, and verify live links after publishing.
+
+Review first-person copy, credential status and publicly visible project claims with De. Keep employer and security details general. Do not add individual credential verification links unless valid links are supplied and checked. Verify the deployment configuration and preserve production until approved. Run `npm ci` and `npm run build`; check navigation, screen sizes, focus behavior and public links. See QA_REPORT.md.

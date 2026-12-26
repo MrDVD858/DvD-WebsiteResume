@@ -1,8 +1,9 @@
-# Redesign v2 validation — 2026-12-26
+# Redesign v2.1 validation — December 26, 2026
 
 ## Checks completed
+
 - `npm run build` (TypeScript and Vite): passed.
-- Chromium headless tests against local production build, with reduced motion enabled:
+- Headless Chromium, local production build, reduced motion enabled:
 
 | Viewport | Result |
 | --- | --- |
@@ -12,17 +13,14 @@
 | 390 × 844 mobile | Pass |
 | 320 × 700 small mobile | Pass |
 
-Each viewport was checked for horizontal overflow, runtime page errors, portrait loading, local font loading, project and career disclosures, and the resume and image HTTP response. Mobile navigation was verified for open/close, Escape focus return, and navigation to the Projects section. Screenshots were inspected during iteration, and the compact mobile portrait was improved.
+Every viewport was checked for width overflow, page/runtime and HTTP errors, portrait and font loading, six project and four career disclosures present, three credentials present, both résumé links and PDF HTTP response. Project disclosure was expanded and collapsed. Mobile/tablet navigation was checked for Escape dismissal, focus return and link navigation to the Experience section with focus transfer.
 
-Automated axe-core scans (WCAG 2 A/AA and 2.1 AA rules): 0 violations at 1440px (22 passing rules) and 390px (23 passing rules). These scans supplement, rather than replace, manual accessibility testing.
+Automated axe-core WCAG 2 A/AA and WCAG 2.1 AA checks returned zero violations at 1440px and 390px. Desktop and mobile hero and full-page screenshots were generated; desktop and mobile hero and desktop page overview visually inspected.
 
-## Resume update
-- Replaced the public resume with a two-page, selectable-text PDF. Rendered both pages and checked text extraction, page count, contact links and removal of granular operational details.
-- The previous resume and source history remain in prior commits.
+## Scope and remaining checks
 
-## Pending before production
-- Confirm deployment settings for the hosting provider, and review a deployed preview if available.
-- Verify real-browser behavior in additional engines (Safari/Firefox) and manually review screen-reader use.
-- Review the public-facing resume and any historical repository content for disclosure risks before release.
-- Validate credential status, content and individual credential verification links before publishing.
-- Build output carries a Browserslist data-age warning; the build itself passes. Dependency upgrades are outside this design iteration.
+- The public-facing résumé and existing portrait are unchanged.
+- No dependency upgrades; existing Browserslist age warning is non-fatal.
+- Automated accessibility and Chromium checks do not replace manual assistive-technology, Safari, Firefox or real-device testing.
+- Review first-person wording and confirm public claims and credentials before publishing.
+- No production deployment in this iteration. Keep main unchanged until approved.
