@@ -4,7 +4,7 @@
 
 A personal portfolio for an experienced IT practitioner and manager, rather than a technology product homepage. Keep the actual name prominent, with the official title immediately below and the portrait secondary in scale (330px desktop maximum and 280px mobile maximum).
 
-- Palette: warm ivory (#f7f5f0), charcoal ink (#252b33), midnight navy (#14263d), slate blue (#52677d), cool pale blue-gray and thin rules.
+- Palette: cool off-white (#f5f7fa), deep blue-gray ink (#202b38), Slate Blue (#364d63), muted slate text (#4b6075), steel blue (#7b91a6) for decorative rules, and pale blue-gray.
 - Typography: self-hosted Newsreader (editorial headlines and results) and Inter (body, navigation, project details), with system fallbacks. Newsreader is distributed under its included OFL license; the Latin weight-variable font uses 200–800.
 - Layout: portrait-led introduction, four plain-text career facts, featured work with an oversized metric, compact additional initiatives, a contrasting personal biography, expertise index, career history, credentials and contact. No generic icon sets, gradients, decorative badges, synthetic imagery or repeated card grid.
 - Use plain first-person writing in the introduction and project descriptions. Preserve factual titles, dates and outcomes; distinguish delivered work from ongoing initiatives.

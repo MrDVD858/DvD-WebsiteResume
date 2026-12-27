@@ -1,5 +1,9 @@
 # Changelog
 
+## Slate Blue comparison preview (December 2026)
+- Created a separate Slate Blue version with cool off-white, slate blue accents and dark blue-gray text.
+- Kept the smaller portrait, identical content and editorial layout for fair comparison with Midnight Navy.
+
 ## Redesign v2.1 — portrait refinement (December 2026)
 - Reduced the desktop portrait maximum width to 330px and mobile to 280px, keeping the original image and responsive behavior.
 
