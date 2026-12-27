@@ -58,7 +58,7 @@ function ExecutiveHero() {
         <blockquote className="leadership-statement">
           <p>My goal is to leave <em>systems</em> and <em>teams</em> in better shape than I found them.</p>
         </blockquote>
-        <p className="hero-description">I lead the Systems Support team and manage enterprise infrastructure, identity and service delivery at a national intellectual property law firm.</p>
+        <p className="hero-description">I lead a six-person IT support team and manage infrastructure and identity for a national intellectual property law firm.</p>
         <CareerFacts />
         <div className="hero-actions">
           <a className="primary-link" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
@@ -79,6 +79,9 @@ export default function App() {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') { setMenuOpen(false); menuButton.current?.focus() }
     }
+    const onFocusIn = (event: FocusEvent) => {
+      if (event.target instanceof Node && !navRef.current?.contains(event.target)) setMenuOpen(false)
+    }
     const onPointerDown = (event: PointerEvent) => {
       if (event.target instanceof Node && !navRef.current?.contains(event.target)) setMenuOpen(false)
     }
@@ -86,10 +89,12 @@ export default function App() {
     const onResize = (event: MediaQueryListEvent) => { if (event.matches) setMenuOpen(false) }
     document.addEventListener('keydown', onKeyDown)
     document.addEventListener('pointerdown', onPointerDown)
+    document.addEventListener('focusin', onFocusIn)
     desktop.addEventListener('change', onResize)
     return () => {
       document.removeEventListener('keydown', onKeyDown)
       document.removeEventListener('pointerdown', onPointerDown)
+      document.removeEventListener('focusin', onFocusIn)
       desktop.removeEventListener('change', onResize)
     }
   }, [menuOpen])
@@ -140,7 +145,7 @@ export default function App() {
             <div className="feature-outcome">
               <p className="outcome-label">Business continuity</p>
               <p className="outcome-headline">{p.featureHeadline ?? p.metric}</p>
-              <p className="outcome-description">{p.impact}</p>
+              <p className="outcome-description">{p.featureSummary}</p>
               <p className="outcome-metric"><strong>{p.metric}</strong><span>{p.metricLabel}</span></p>
             </div>
           </article>)}
@@ -156,7 +161,7 @@ export default function App() {
 
       <section className="leadership-section section" id="leadership" tabIndex={-1}>
         <div className="shell">
-          <div className="section-intro"><h2>How I lead</h2><p>My role spans infrastructure, service delivery, cloud administration and the people who keep it all running.</p></div>
+          <div className="section-intro"><h2>How I lead</h2><p>I develop technicians, improve service workflows and keep critical systems dependable across the firm.</p></div>
           <div className="leadership-grid">
             {pillars.slice(0, 2).map(p => <article key={p.title} className="leadership-pillar">
               <h3>{p.title}</h3><p>{p.description}</p><p className="skill-line">{p.skills.join(' · ')}</p>
