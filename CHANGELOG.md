@@ -1,5 +1,28 @@
 # Changelog
 
+## Hybrid palette — background depth
+- Replaced warm ivory with a cool light gray canvas and differentiated full-width blue-gray hero and biography surfaces.
+- Darkened supporting text, rules and career facts for stronger definition; retained navy accents, smaller portrait, layout and content.
+
+## Hybrid palette comparison preview
+- Combined Midnight Navy primary actions and contact, warm ivory background, slate blue project outcomes and secondary links, and a mist-blue biography section.
+- Preserved the smaller portrait, layouts, content and résumé; original two comparison branches remain unchanged.
+
+## Redesign v2.1 — portrait refinement (December 2026)
+- Reduced the desktop portrait maximum width to 330px and mobile to 280px, keeping the original image and responsive behavior.
+
+## Redesign v2.1 — midnight navy palette
+- Replaced forest green and sage with midnight navy, slate blue and pale blue-gray; retained the warm ivory editorial layout, typography, content, résumé and portrait.
+- Matched the favicon and browser theme to the revised palette.
+
+## Redesign v2.1 — editorial development (December 2026)
+- Replaced the navy hero, decorative cards and generic headlines with a warm editorial visual identity, large serif name and original existing portrait.
+- Added self-hosted, licensed Newsreader for headlines and retained Inter for body text.
+- Prioritized project outcomes and redesigned the work, expertise, career and credentials sections as clean editorial lists.
+- Rewrote introduction and project descriptions in a more direct first-person voice; preserved verified facts, ongoing status, links, anchors and public résumé.
+- Retained responsive navigation, accessible disclosures and reduced-motion support.
+- Production main was left untouched; working branch is redesign/v2.1.
+
 ## Redesign v2 — development (December 2026)
 - Replaced the animated network-globe landing page with a portrait-led IT infrastructure and operations leadership portfolio.
 - Added six project case studies, including outcome-focused featured projects, with clearly labeled ongoing work.
@@ -10,4 +33,4 @@
 
 - Replaced the downloadable resume with a two-page public-facing leadership resume, retaining documented career outcomes and generalizing detailed operational information.
 
-The main branch is unchanged. Old components and historical commits remain available as reference; they are not rendered by the redesign.
+At the time of v2 development, the main branch was unchanged. V2 was subsequently released. Old components and historical commits remain available as reference; they are not rendered by the redesign.
