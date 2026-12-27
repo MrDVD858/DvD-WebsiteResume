@@ -1,5 +1,11 @@
 # Changelog
 
+## v3 Phase 6 polish (December 2026)
+- Refined the executive hero, mobile spacing, portrait balance, champagne accent and primary work action.
+- Revised leadership and project copy using existing verified experience, while preserving the résumé and original portrait.
+- Close mobile navigation when keyboard focus leaves it and constrain its height on short screens.
+- Retained the development branch and production isolation.
+
 ## v3 — Modern Executive preview (December 2026)
 - Recompose the opening section into Midnight Navy identity and Soft Pearl leadership panels with restrained Champagne accents.
 - Use the original portrait, official title and leadership statement. Move all four career facts into the opening composition.
