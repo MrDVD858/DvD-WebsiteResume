@@ -42,3 +42,9 @@ Automated axe-core WCAG 2 A/AA and WCAG 2.1 AA checks returned zero violations a
 - Chromium checks at 1440, 1024, 820, 390 and 320px passed: no overflow or runtime errors, portrait widths unchanged, PDF response successful.
 - Automated axe-core WCAG 2 A/AA and 2.1 AA: zero violations at 1440px and 390px.
 - Desktop hero screenshot inspected. Safari and physical-device review remain recommended.
+
+## Hybrid background refinement
+- TypeScript/Vite production build passed.
+- Chromium checks at 1440, 1024, 820, 390 and 320px passed: no horizontal overflow or runtime errors; portrait sizes retained; résumé response successful.
+- Automated axe-core WCAG 2 A/AA and 2.1 AA: zero violations at 1440 and 390px.
+- Desktop and mobile hero screenshots visually inspected. Safari and physical-device review remain recommended.

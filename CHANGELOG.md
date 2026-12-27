@@ -1,5 +1,9 @@
 # Changelog
 
+## Hybrid palette — background depth
+- Replaced warm ivory with a cool light gray canvas and differentiated full-width blue-gray hero and biography surfaces.
+- Darkened supporting text, rules and career facts for stronger definition; retained navy accents, smaller portrait, layout and content.
+
 ## Hybrid palette comparison preview
 - Combined Midnight Navy primary actions and contact, warm ivory background, slate blue project outcomes and secondary links, and a mist-blue biography section.
 - Preserved the smaller portrait, layouts, content and résumé; original two comparison branches remain unchanged.

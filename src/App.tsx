@@ -67,8 +67,8 @@ export default function App() {
     </header>
 
     <main id="main" tabIndex={-1}>
-      <section className="hero shell" id="home" tabIndex={-1} aria-labelledby="hero-title">
-        <div className="hero-grid">
+      <section className="hero" id="home" tabIndex={-1} aria-labelledby="hero-title">
+        <div className="shell hero-grid">
           <div className="hero-copy">
             <p className="location">San Diego, California</p>
             <h1 id="hero-title">De Van Do<span>.</span></h1>
@@ -84,7 +84,7 @@ export default function App() {
             <figcaption><span>IT operations &amp; infrastructure</span><a href={linkedin} target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></figcaption>
           </figure>
         </div>
-        <dl className="facts" aria-label="Career at a glance">
+        <dl className="shell facts" aria-label="Career at a glance">
           {facts.map(f => <div key={f.label}><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
         </dl>
       </section>
