@@ -78,3 +78,13 @@ At each size, all internal anchors resolved, the 800px source portrait loaded, a
 The navigation résumé download completed; its 37,229-byte PDF Git blob hash matched the original (`80c4a13ea3e0bea43afc19e5ad5f931880b14aa8`). Both public photograph and résumé blobs, locally hosted fonts and dependency manifests are identical to main. In the public browser, devando.dev still rendered the v2.1 hero. GitHub main remained at `f54bece4dcbf64e6f1dbebeb5ccdb87e4f2600da`.
 
 A documentation-only follow-up records this validation. Independent design review, full automated accessibility and performance tests, physical-device/Safari/Firefox verification and final refinements remain for Phases 5–6. No production settings or branch changes.
+
+
+## Phase 6 polish verification (December 27, 2026)
+
+- Cloudflare branch preview rendered the revised six-person introduction, revised styles and project copy after the development commits. This is evidence that its configured TypeScript/Vite build completed. Local `npm run build` was unavailable because this environment could not resolve the npm registry and lacked cached dependencies.
+- Browser viewport checks at 1440 × 900, 768 × 1024, 390 × 844 and 320 × 700 showed no horizontal overflow. The 390px first-screen actions ended at approximately 754px. At 320px, the page remains readable and the actions require scrolling.
+- The original 800px portrait loaded. All internal anchors resolved. The four résumé links point to `/resume.pdf`, and that URL opened in the browser PDF viewer. The original portrait and résumé blobs were not edited.
+- Keyboard check: Tab from the final mobile menu link moved to LinkedIn and closed the menu, leaving focus visible. Escape closed an open menu and returned focus to the menu button. Native project and career disclosures remain in the rendered page.
+- Visual inspection covered desktop, tablet, 390px and 320px responsive layouts. Full axe automation, physical device, Safari, Firefox and 200% browser zoom were not run in this environment. No WCAG conformance claim is made.
+- GitHub main remains at `f54bece4dcbf64e6f1dbebeb5ccdb87e4f2600da`; the Cloudflare branch preview is https://redesign-astra-v3.dvd-websiteresume.pages.dev/.
