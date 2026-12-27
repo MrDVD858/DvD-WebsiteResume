@@ -59,3 +59,22 @@ The preceding results are for earlier v2.1 and hybrid layouts. They are historic
 - Local dependency installation could not complete in the restricted development environment: npm registry DNS unavailable and the required packages were not present in the offline cache. Use the existing Cloudflare Pages `npm run build` as the compilation check.
 - After the build, review the rendered preview at desktop, tablet, mobile and 320px widths, test navigation, native disclosures, focus behavior, PDF response, asset loads and width overflow. Check any remaining visual refinements independently in Phase 5; complete the full accessibility and cross-browser QA in Phase 6.
 - Preserve portrait and résumé Git blobs unchanged; verify the production ref stays at the starting commit. No production release during Phase 4.
+
+### Phase 4 results — rendered Cloudflare preview
+
+- Cloudflare Pages completed the existing TypeScript/Vite production build for commit `b2c73538c22bec663478ec10cd4bb0022fb7b056`. Branch preview: https://redesign-astra-v3.dvd-websiteresume.pages.dev/.
+- Rendered browser checks on that deployment (the browser includes a 15px scrollbar):
+
+| Viewport (CSS px) | Document client / scroll width | Portrait width | Result |
+| --- | --- | --- | --- |
+| 1440 × 900 | 1425 / 1425 | 264px | Pass |
+| 1024 × 768 | 1009 / 1009 | 240px | Pass |
+| 820 × 1180 | 805 / 805 | 226px | Pass |
+| 390 × 844 | 375 / 375 | 105px | Pass |
+| 320 × 700 | 305 / 305 | 88px | Pass |
+
+At each size, all internal anchors resolved, the 800px source portrait loaded, and four career metrics, six project disclosures, four career disclosures and four résumé links were present. Desktop homepage, leadership, project and contact sections and mobile hero/career layouts were visually inspected. The mobile menu opened and closed, Escape returned focus to the menu control, and selecting Career closed the menu and focused the destination section. The document management and previous-role disclosures expanded and collapsed. Browser warning/error log was empty at the inspected desktop state.
+
+The navigation résumé download completed; its 37,229-byte PDF Git blob hash matched the original (`80c4a13ea3e0bea43afc19e5ad5f931880b14aa8`). Both public photograph and résumé blobs, locally hosted fonts and dependency manifests are identical to main. In the public browser, devando.dev still rendered the v2.1 hero. GitHub main remained at `f54bece4dcbf64e6f1dbebeb5ccdb87e4f2600da`.
+
+A documentation-only follow-up records this validation. Independent design review, full automated accessibility and performance tests, physical-device/Safari/Firefox verification and final refinements remain for Phases 5–6. No production settings or branch changes.
