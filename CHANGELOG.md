@@ -1,5 +1,13 @@
 # Changelog
 
+## v3 — Modern Executive preview (December 2026)
+- Recompose the opening section into Midnight Navy identity and Soft Pearl leadership panels with restrained Champagne accents.
+- Use the original portrait, official title and leadership statement. Move all four career facts into the opening composition.
+- Feature the verified Monday operational-readiness outcome from document management modernization and reorder the other initiatives by leadership relevance.
+- Group the two leadership pillars and the four technical capabilities. Emphasize the current career role and provide a compact résumé link in navigation.
+- Maintain the existing anchors, native project and career disclosures, mobile navigation, reduced-motion support, structured SEO metadata and original public résumé.
+- Preserve the existing architecture and locked dependencies. Preview on `redesign/astra-v3`; no production merge or hosting changes.
+
 ## Hybrid palette — background depth
 - Replaced warm ivory with a cool light gray canvas and differentiated full-width blue-gray hero and biography surfaces.
 - Darkened supporting text, rules and career facts for stronger definition; retained navy accents, smaller portrait, layout and content.

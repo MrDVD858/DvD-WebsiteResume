@@ -1,21 +1,30 @@
-# devando.dev — v2.1 editorial direction
+# devando.dev — v3 Modern Executive
 
-## Design
+## Chosen concept
 
-A personal portfolio for an experienced IT practitioner and manager, rather than a technology product homepage. Keep the actual name prominent, with the official title immediately below and the portrait secondary in scale (330px desktop maximum and 280px mobile maximum).
+Concept 3A, Midnight Navy & Champagne. A personal executive portfolio for an experienced infrastructure practitioner and IT support manager. Retain the official title, original photograph, downloadable public-facing résumé and verified career information.
 
-- Palette: cool light gray (#eef2f5) for the canvas, full-width mist-blue hero (#dce7ef), deeper blue-gray biography band (#d2dfe9), charcoal ink (#252b33), midnight navy (#14263d) for primary actions and contact, slate blue (#364d63) for project outcomes and secondary links, and deeper muted slate (#435a70) for supporting copy.
-- Typography: self-hosted Newsreader (editorial headlines and results) and Inter (body, navigation, project details), with system fallbacks. Newsreader is distributed under its included OFL license; the Latin weight-variable font uses 200–800.
-- Layout: portrait-led introduction, four plain-text career facts, featured work with an oversized metric, compact additional initiatives, a contrasting personal biography, expertise index, career history, credentials and contact. No generic icon sets, gradients, decorative badges, synthetic imagery or repeated card grid.
-- Use plain first-person writing in the introduction and project descriptions. Preserve factual titles, dates and outcomes; distinguish delivered work from ongoing initiatives.
-- Maintain anchors, links and accessible native disclosures. Use stable spacing, responsive type, meaningful headings and visible keyboard focus.
+## Design system
 
-## Development
+- Midnight navy (#10243a): identity panel, featured outcome and contact.
+- Soft pearl (#f3f4f2): principal reading surface.
+- Champagne (#c4a46b): rules and accents on navy. Use accessible dark gold (#765925) for accent text on light surfaces; champagne on pearl has insufficient text contrast.
+- Charcoal (#242d38), muted slate (#4b5c6d), cool gray (#e5e9ec).
+- Self-hosted Newsreader and Inter. The leadership statement uses limited italic emphasis with the existing regular Newsreader asset. Retain the font licenses.
+- Desktop identity panel occupies approximately 35% of the homepage. It contains the name, official title, original portrait (maximum 264px), location and LinkedIn link. The right panel contains the leadership statement, concise professional description, four career facts and actions.
+- Tablet: compact split layout; metrics move to two columns. At 767px and below, the portrait and identity form a compact band above the leadership statement and metrics. Check widths down to 320px.
+- Editorial rules, squared surfaces, purposeful contrast and minimal motion. No cards with decorative icons, gradients, artificial headshots, animated metrics or unnecessary dependencies.
 
-React, TypeScript and Vite are unchanged. Edit `src/data/portfolio.ts` for projects, expertise, roles and credentials. Shared firm metrics remain in `src/data/firmStats.ts`. The existing portrait and public-facing résumé remain unchanged. Historical components remain in the repository but are not rendered.
+## Content hierarchy
 
-The editorial direction was implemented directly in code. Figma was not required for the implementation. The design is original, using general editorial principles rather than reproducing a reference site.
+Selected work leads with the existing document management transformation case study and business continuity outcome. Then present the service delivery, endpoint, automation, multi-office and AI initiatives. Maintain delivered/in-progress distinctions and native accessible disclosures. Do not describe the four phases as four separate migrations.
 
-## Before production
+Leadership and expertise present the two operations/people pillars first and the four technical pillars together. Career progression emphasizes the present role, followed by the remaining three roles. About, education, credentials and direct contact follow. The original philosophy moves from About to the homepage.
 
-Review first-person copy, credential status and publicly visible project claims with De. Keep employer and security details general. Do not add individual credential verification links unless valid links are supplied and checked. Verify the deployment configuration and preserve production until approved. Run `npm ci` and `npm run build`; check navigation, screen sizes, focus behavior and public links. See QA_REPORT.md.
+Retain the existing home, project, about, leadership, expertise, experience, certification and contact anchors. Résumé and LinkedIn remain available. Keep public infrastructure and security details general.
+
+## Development and release
+
+React, TypeScript, Vite, Tailwind and the locked dependencies remain unchanged. The active application uses `src/App.tsx`, `src/index.css`, `src/data/portfolio.ts` and `src/data/firmStats.ts`. The historic components remain unused and untouched.
+
+Development branch: `redesign/astra-v3`, based on approved v2.1 release `f54bece`. Production branch: `main`. Cloudflare Pages uses the existing repository integration with `npm run build`, output `dist`, and automatic non-production previews. Do not merge or change hosting settings until production is explicitly approved. Use the retained production deployment and commit as the rollback baseline. See QA_REPORT.md.

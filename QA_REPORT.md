@@ -48,3 +48,14 @@ Automated axe-core WCAG 2 A/AA and WCAG 2.1 AA checks returned zero violations a
 - Chromium checks at 1440, 1024, 820, 390 and 320px passed: no horizontal overflow or runtime errors; portrait sizes retained; résumé response successful.
 - Automated axe-core WCAG 2 A/AA and 2.1 AA: zero violations at 1440 and 390px.
 - Desktop and mobile hero screenshots visually inspected. Safari and physical-device review remain recommended.
+
+
+## v3 — Modern Executive preview validation plan (December 27, 2026)
+
+The preceding results are for earlier v2.1 and hybrid layouts. They are historical baselines, not test results for v3.
+
+- Starting production commit: `f54bece4dcbf64e6f1dbebeb5ccdb87e4f2600da`.
+- Development branch: `redesign/astra-v3`. Verify Cloudflare builds it as Preview, without changing production.
+- Local dependency installation could not complete in the restricted development environment: npm registry DNS unavailable and the required packages were not present in the offline cache. Use the existing Cloudflare Pages `npm run build` as the compilation check.
+- After the build, review the rendered preview at desktop, tablet, mobile and 320px widths, test navigation, native disclosures, focus behavior, PDF response, asset loads and width overflow. Check any remaining visual refinements independently in Phase 5; complete the full accessibility and cross-browser QA in Phase 6.
+- Preserve portrait and résumé Git blobs unchanged; verify the production ref stays at the starting commit. No production release during Phase 4.

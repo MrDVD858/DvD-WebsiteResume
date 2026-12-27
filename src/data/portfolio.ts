@@ -10,28 +10,12 @@ export const pillars = [
 
 export const projects = [
   {
-    title: 'IT process automation', category: 'Operational efficiency', status: 'Delivered', featured: true,
-    description: 'I built scripts and API workflows for bulk document workspace administration, identity and messaging tasks.',
-    metric: 'Days to minutes', metricLabel: 'Administrative task turnaround',
-    challenge: 'Bulk document workspace administration was time-consuming and heavily dependent on manual work.',
-    approach: 'Built PowerShell and REST API workflows, then extended automation to identity and messaging administration.',
-    impact: 'Reduced selected multiday administrative tasks to minutes.'
-  },
-  {
     title: 'Document management transformation', category: 'Enterprise applications', status: 'Delivered', featured: true,
     description: 'I led successive document management migrations, planning cutovers around the firm’s working week.',
-    metric: '4 phases', metricLabel: 'Document management modernization',
+    featureHeadline: 'Ready for Monday.', metric: '4 phases', metricLabel: 'Document management modernization',
     challenge: 'Modernize document management across a national firm without disrupting daily legal work.',
     approach: 'Planned successive migrations from file shares to enterprise document management and cloud platforms, using weekend cutover windows.',
     impact: 'Users were operational on Monday following each migration cutover.'
-  },
-  {
-    title: 'Enterprise endpoint modernization', category: 'Cloud & identity', status: 'In progress', featured: false,
-    description: 'I’m leading a phased move toward centrally managed firm devices.',
-    metric: 'Entra ID + Intune', metricLabel: 'Modern management strategy',
-    challenge: 'Transition a hybrid device estate to a more consistent, modern management model.',
-    approach: 'Lead the firm-managed device initiative, starting with a partner pilot and planning broader adoption.',
-    impact: 'The initiative is underway; the objective is improved central management, security and mobility.'
   },
   {
     title: 'IT service delivery modernization', category: 'Operations & leadership', status: 'Delivered', featured: false,
@@ -42,12 +26,20 @@ export const projects = [
     impact: 'Established a structured service platform and a more balanced approach to technician workload.'
   },
   {
-    title: 'Enterprise AI adoption', category: 'Emerging technology', status: 'In progress', featured: false,
-    description: 'I contribute to technology and AI committee initiatives, with a focus on enterprise requirements.',
-    metric: 'Evaluation underway', metricLabel: 'Responsible evaluation',
-    challenge: 'Evaluate emerging AI capabilities against enterprise requirements and business needs.',
-    approach: 'Contribute to technology and AI committee initiatives, evaluation and integration planning.',
-    impact: 'The work is ongoing, with a focus on responsible adoption and practical business use cases.'
+    title: 'Enterprise endpoint modernization', category: 'Cloud & identity', status: 'In progress', featured: false,
+    description: 'I’m leading a phased move toward centrally managed firm devices.',
+    metric: 'Entra ID + Intune', metricLabel: 'Modern management strategy',
+    challenge: 'Transition a hybrid device estate to a more consistent, modern management model.',
+    approach: 'Lead the firm-managed device initiative, starting with a partner pilot and planning broader adoption.',
+    impact: 'The initiative is underway; the objective is improved central management, security and mobility.'
+  },
+  {
+    title: 'IT process automation', category: 'Operational efficiency', status: 'Delivered', featured: false,
+    description: 'I built scripts and API workflows for bulk document workspace administration, identity and messaging tasks.',
+    metric: 'Days to minutes', metricLabel: 'Administrative task turnaround',
+    challenge: 'Bulk document workspace administration was time-consuming and heavily dependent on manual work.',
+    approach: 'Built PowerShell and REST API workflows, then extended automation to identity and messaging administration.',
+    impact: 'Reduced selected multiday administrative tasks to minutes.'
   },
   {
     title: 'Multi-office infrastructure delivery', category: 'Business continuity', status: 'Delivered', featured: false,
@@ -56,6 +48,14 @@ export const projects = [
     challenge: 'Deliver technology in time-sensitive environments while preserving continuity.',
     approach: 'Coordinated connectivity, equipment and on-site support, and mentored technicians in deployment practices.',
     impact: 'Delivered 15 office relocations and more than 30 off-site trial technology deployments.'
+  },
+  {
+    title: 'Enterprise AI adoption', category: 'Emerging technology', status: 'In progress', featured: false,
+    description: 'I contribute to technology and AI committee initiatives, with a focus on enterprise requirements.',
+    metric: 'Evaluation underway', metricLabel: 'Responsible evaluation',
+    challenge: 'Evaluate emerging AI capabilities against enterprise requirements and business needs.',
+    approach: 'Contribute to technology and AI committee initiatives, evaluation and integration planning.',
+    impact: 'The work is ongoing, with a focus on responsible adoption and practical business use cases.'
   }
 ]
 
