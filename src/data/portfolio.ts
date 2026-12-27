@@ -1,7 +1,7 @@
 /** Public-facing portfolio copy. Keep operational details general and validate new facts before publication. */
 export const pillars = [
-  { title: 'IT operations & service delivery', description: 'Keeping services reliable, coordinating escalations and improving the way day-to-day support work gets done.', skills: ['ITSM', 'Escalation', 'Runbooks'] },
-  { title: 'People & team development', description: 'Hiring and mentoring technicians, balancing workloads, and helping the team take ownership of more complex work.', skills: ['Coaching', 'Team leadership', 'Process design'] },
+  { title: 'IT operations & service delivery', description: 'I led the move to a modern service desk platform and introduced a rotation for assigning tickets across the team.', skills: ['ITSM', 'Escalation', 'Runbooks'] },
+  { title: 'People & team development', description: 'I hire and mentor technicians, share operational knowledge and give team members opportunities to take on more complex work.', skills: ['Coaching', 'Team leadership', 'Process design'] },
   { title: 'Cloud & identity modernization', description: 'Managing Microsoft cloud services and hybrid identity while moving toward centrally managed devices.', skills: ['Microsoft 365', 'Entra ID', 'Intune'] },
   { title: 'Security & information governance', description: 'Managing access throughout the employee lifecycle, endpoint controls and enterprise application permissions.', skills: ['Identity lifecycle', 'Access governance'] },
   { title: 'Enterprise platforms & infrastructure', description: 'Supporting the networks, storage and enterprise platforms that keep legal teams working.', skills: ['iManage', 'Relativity', 'Infrastructure'] },
@@ -12,7 +12,7 @@ export const projects = [
   {
     title: 'Document management transformation', category: 'Enterprise applications', status: 'Delivered', featured: true,
     description: 'I led successive document management migrations, planning cutovers around the firm’s working week.',
-    featureHeadline: 'Ready for Monday.', metric: '4 phases', metricLabel: 'Document management modernization',
+    featureHeadline: 'Ready for Monday.', featureSummary: 'Success meant attorneys and staff could begin work after each weekend cutover.', metric: '4 phases', metricLabel: 'Document management modernization',
     challenge: 'Modernize document management across a national firm without disrupting daily legal work.',
     approach: 'Planned successive migrations from file shares to enterprise document management and cloud platforms, using weekend cutover windows.',
     impact: 'Users were operational on Monday following each migration cutover.'
@@ -20,14 +20,14 @@ export const projects = [
   {
     title: 'IT service delivery modernization', category: 'Operations & leadership', status: 'Delivered', featured: false,
     description: 'I led the move from a legacy ticketing system to a modern ITSM platform with clearer assignment workflows.',
-    metric: 'Clearer workflows', metricLabel: 'Service delivery model',
+    metric: 'ITSM rollout', metricLabel: 'Ticket rotation and assignment',
     challenge: 'Replace a legacy ticketing platform and distribute work more consistently across the support team.',
     approach: 'Led platform selection and implementation, with role-based permissions and rotation-based ticket assignment.',
     impact: 'Established a structured service platform and a more balanced approach to technician workload.'
   },
   {
     title: 'Enterprise endpoint modernization', category: 'Cloud & identity', status: 'In progress', featured: false,
-    description: 'I’m leading a phased move toward centrally managed firm devices.',
+    description: 'I’m leading a partner pilot and planning the broader rollout of centrally managed firm devices.',
     metric: 'Entra ID + Intune', metricLabel: 'Modern management strategy',
     challenge: 'Transition a hybrid device estate to a more consistent, modern management model.',
     approach: 'Lead the firm-managed device initiative, starting with a partner pilot and planning broader adoption.',
@@ -51,8 +51,8 @@ export const projects = [
   },
   {
     title: 'Enterprise AI adoption', category: 'Emerging technology', status: 'In progress', featured: false,
-    description: 'I contribute to technology and AI committee initiatives, with a focus on enterprise requirements.',
-    metric: 'Evaluation underway', metricLabel: 'Responsible evaluation',
+    description: 'I contribute to the firm’s technology and AI committee as it evaluates practical enterprise use cases.',
+    metric: 'In evaluation', metricLabel: 'Technology and AI committee',
     challenge: 'Evaluate emerging AI capabilities against enterprise requirements and business needs.',
     approach: 'Contribute to technology and AI committee initiatives, evaluation and integration planning.',
     impact: 'The work is ongoing, with a focus on responsible adoption and practical business use cases.'
