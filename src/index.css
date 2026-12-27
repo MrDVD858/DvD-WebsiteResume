@@ -18,14 +18,14 @@
 }
 
 :root {
-  --navy: #10243a;
+  --navy: #102438;
   --navy-deep: #0b1e31;
   --champagne: #c4a46b;
   --gold-ink: #765925;
-  --paper: #f3f4f2;
-  --surface: #e5e9ec;
+  --paper: #f4f4f1;
+  --surface: #e5ebef;
   --ink: #242d38;
-  --muted: #4b5c6d;
+  --muted: #475766;
   --line: #c3ccd3;
   --on-dark: #f3f4f2;
   --on-dark-muted: #d1dae5;
@@ -76,10 +76,11 @@ section[tabindex]:focus, #expertise:focus, main:focus { outline: none; }
 }
 .brand {
   display: flex; align-items: center; width: min(calc(100% - 64px), var(--identity-content));
-  min-height: 44px; font-size: 23px; font-weight: 650;
-  letter-spacing: -.07em; line-height: 1;
+  min-height: 44px; font-size: 16px; font-weight: 600;
+  letter-spacing: -.025em; line-height: 1;
 }
 .brand span { color: var(--champagne); }
+@media (min-width: 901px) { .brand { font-size: 0; } .brand::after { content: 'De Van Do'; font-size: 16px; letter-spacing: -.02em; } .brand span { display: none; } }
 .nav-links {
   display: flex; justify-content: flex-end; align-items: center; gap: clamp(18px, 2.3vw, 35px);
   padding-inline: var(--hero-pad);
@@ -104,7 +105,7 @@ section[tabindex]:focus, #expertise:focus, main:focus { outline: none; }
 }
 .identity-inner {
   width: min(100%, var(--identity-content));
-  display: grid; gap: 24px;
+  display: grid; gap: 20px;
   grid-template-areas: "name" "photo" "details";
 }
 #hero-title {
@@ -128,14 +129,14 @@ section[tabindex]:focus, #expertise:focus, main:focus { outline: none; }
 .message-inner { max-width: 850px; width: 100%; min-width: 0; }
 .quote-mark {
   display: block; width: max-content; height: 50px; margin-bottom: 7px;
-  color: var(--gold-ink); font: 500 94px/.9 var(--serif);
+  color: var(--champagne); font: 500 94px/.9 var(--serif);
 }
 .leadership-statement {
-  color: var(--navy); font: 500 clamp(45px, 4.72vw, 76px)/1.035 var(--serif);
-  letter-spacing: -.038em; max-width: 17.5ch;
+  color: var(--navy); font: 500 clamp(45px, 4.55vw, 72px)/1.105 var(--serif);
+  letter-spacing: -.018em; max-width: 17.5ch;
 }
 .leadership-statement em {
-  font-style: italic; font-synthesis: style; font-weight: 500;
+  font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-synthesis: none; font-weight: 400;
 }
 .hero-description {
   color: var(--muted); font-size: clamp(15px, 1.24vw, 18px);
@@ -156,9 +157,9 @@ section[tabindex]:focus, #expertise:focus, main:focus { outline: none; }
   display: inline-flex; align-items: center; gap: 9px; min-height: 44px; font-weight: 600; font-size: 14px;
   color: var(--navy); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px;
 }
-.primary-link { font-size: 16px; }
-.primary-link span { color: var(--gold-ink); font-size: 18px; }
-.primary-link:hover, .text-link:hover { color: var(--gold-ink); text-decoration-thickness: 2px; }
+.primary-link { font-size: 14px; padding: 11px 18px; background: var(--navy); color: var(--paper); text-decoration: none; }
+.primary-link span { color: var(--champagne); font-size: 18px; }
+.primary-link:hover { background: var(--navy-deep); color: white; } .text-link:hover { color: var(--gold-ink); text-decoration-thickness: 2px; }
 
 .section { padding-block: var(--section-space); }
 h2 { color: var(--navy); font: 500 clamp(42px, 4.3vw, 64px)/1.06 var(--serif); letter-spacing: -.039em; }
@@ -306,28 +307,28 @@ details[open] > summary .detail-mark::before { content: "−"; }
 @media (max-width: 767px) {
   :root { --page-pad: 22px; --hero-pad: 22px; --section-space: 57px; }
   .hero { grid-template-columns: minmax(0, 1fr); }
-  .identity-panel { padding: 17px var(--page-pad) 26px; }
+  .identity-panel { padding: 10px var(--page-pad) 17px; }
   .identity-inner {
     width: 100%; max-width: 510px;
     grid-template-columns: clamp(96px, 27vw, 140px) minmax(0, 1fr);
     grid-template-areas: "photo name" "photo details";
-    gap: 6px 18px; align-items: start;
+    gap: 4px 18px; align-items: start;
   }
   #hero-title { font-size: clamp(25px, 6.5vw, 34px); align-self: end; line-height: 1.13; }
   .portrait { width: 100%; max-width: 140px; align-self: center; }
-  .hero-role { font-size: 15px; line-height: 1.4; letter-spacing: -.01em; }
-  .hero-role span { display: inline; }
+  .hero-role { font-size: 14px; line-height: 1.34; letter-spacing: -.015em; }
+  .hero-role span { display: block; }
   .location { margin-top: 8px; font-size: 13px; }
-  .identity-link { font-size: 13px; min-height: 40px; }
-  .hero-message { padding: 30px var(--hero-pad) 38px; display: block; }
+  .identity-link { font-size: 13px; min-height: 36px; }
+  .hero-message { padding: 24px var(--hero-pad) 31px; display: block; }
   .message-inner { max-width: 510px; margin-inline: auto; }
-  .quote-mark { font-size: 68px; height: 37px; margin-bottom: 4px; }
-  .leadership-statement { font-size: clamp(36px, 8.4vw, 52px); max-width: 19ch; line-height: 1.08; letter-spacing: -.033em; }
-  .hero-description { font-size: 16px; margin-top: 17px; line-height: 1.65; }
-  .career-facts { margin-top: 22px; padding-top: 17px; gap: 16px 0; }
-  .career-facts dd { font-size: 38px; }
+  .quote-mark { font-size: 68px; height: 31px; margin-bottom: 3px; }
+  .leadership-statement { font-size: clamp(36px, 8.4vw, 52px); max-width: 19ch; line-height: 1.105; letter-spacing: -.018em; }
+  .hero-description { font-size: 15px; margin-top: 13px; line-height: 1.55; }
+  .career-facts { margin-top: 16px; padding-top: 13px; gap: 10px 0; }
+  .career-facts dd { font-size: 35px; }
   .career-facts dt { font-size: 13px; }
-  .hero-actions { margin-top: 15px; gap: 1px 20px; }
+  .hero-actions { margin-top: 14px; gap: 5px 16px; }
   .section-intro, .career-grid, .about-grid, .contact-inner { grid-template-columns: minmax(0, 1fr); gap: 15px; }
   .section-intro { padding-bottom: 24px; }
   h2 { font-size: clamp(36px, 8.8vw, 50px); }
@@ -369,7 +370,7 @@ details[open] > summary .detail-mark::before { content: "−"; }
   :root { --page-pad: 16px; --hero-pad: 16px; }
   .identity-inner { grid-template-columns: 88px minmax(0, 1fr); gap: 5px 14px; }
   #hero-title { font-size: 25px; }
-  .hero-role { font-size: 14px; }
+  .hero-role { font-size: 13px; }
   .leadership-statement { font-size: 34px; }
   .career-facts dd { font-size: 35px; }
   .career-facts div { padding-inline: 12px; }
