@@ -145,7 +145,7 @@ export default function App() {
             <div className="feature-outcome">
               <p className="outcome-label">Business continuity</p>
               <p className="outcome-headline">{p.featureHeadline ?? p.metric}</p>
-              <p className="outcome-description">{p.featureSummary}</p>
+              <p className="outcome-description">{'featureSummary' in p ? p.featureSummary : p.impact}</p>
               <p className="outcome-metric"><strong>{p.metric}</strong><span>{p.metricLabel}</span></p>
             </div>
           </article>)}
