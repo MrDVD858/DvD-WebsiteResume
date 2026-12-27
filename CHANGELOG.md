@@ -1,5 +1,9 @@
 # Changelog
 
+## Redesign v2.1 — midnight navy palette
+- Replaced forest green and sage with midnight navy, slate blue and pale blue-gray; retained the warm ivory editorial layout, typography, content, résumé and portrait.
+- Matched the favicon and browser theme to the revised palette.
+
 ## Redesign v2.1 — editorial development (December 2026)
 - Replaced the navy hero, decorative cards and generic headlines with a warm editorial visual identity, large serif name and original existing portrait.
 - Added self-hosted, licensed Newsreader for headlines and retained Inter for body text.

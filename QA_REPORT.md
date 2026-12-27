@@ -24,3 +24,9 @@ Automated axe-core WCAG 2 A/AA and WCAG 2.1 AA checks returned zero violations a
 - Automated accessibility and Chromium checks do not replace manual assistive-technology, Safari, Firefox or real-device testing.
 - Review first-person wording and confirm public claims and credentials before publishing.
 - No production deployment in this iteration. Keep main unchanged until approved.
+
+## Midnight navy palette revision
+
+- Production build passed after replacing green/sage with navy and slate.
+- Calculated color contrast: main ink on ivory 13.09:1, navy accent on ivory 14.02:1, slate text on ivory 5.36:1, slate on pale blue-gray 4.88:1, light contact text on navy 12.50:1.
+- Layout, interactions and public assets were unchanged. The earlier full-browser and axe-core results apply to the initial editorial revision; fresh Safari/device review is still recommended.
