@@ -1,5 +1,8 @@
 # Changelog
 
+## Redesign v2.1 — portrait refinement (December 2026)
+- Reduced the desktop portrait maximum width to 330px and mobile to 280px, keeping the original image and responsive behavior.
+
 ## Redesign v2.1 — midnight navy palette
 - Replaced forest green and sage with midnight navy, slate blue and pale blue-gray; retained the warm ivory editorial layout, typography, content, résumé and portrait.
 - Matched the favicon and browser theme to the revised palette.

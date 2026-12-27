@@ -2,7 +2,7 @@
 
 ## Design
 
-A personal portfolio for an experienced IT practitioner and manager, rather than a technology product homepage. Keep the actual name and professional portrait prominent, with the official title immediately below.
+A personal portfolio for an experienced IT practitioner and manager, rather than a technology product homepage. Keep the actual name prominent, with the official title immediately below and the portrait secondary in scale (330px desktop maximum and 280px mobile maximum).
 
 - Palette: warm ivory (#f7f5f0), charcoal ink (#252b33), midnight navy (#14263d), slate blue (#52677d), cool pale blue-gray and thin rules.
 - Typography: self-hosted Newsreader (editorial headlines and results) and Inter (body, navigation, project details), with system fallbacks. Newsreader is distributed under its included OFL license; the Latin weight-variable font uses 200–800.

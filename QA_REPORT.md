@@ -30,3 +30,9 @@ Automated axe-core WCAG 2 A/AA and WCAG 2.1 AA checks returned zero violations a
 - Production build passed after replacing green/sage with navy and slate.
 - Calculated color contrast: main ink on ivory 13.09:1, navy accent on ivory 14.02:1, slate text on ivory 5.36:1, slate on pale blue-gray 4.88:1, light contact text on navy 12.50:1.
 - Layout, interactions and public assets were unchanged. The earlier full-browser and axe-core results apply to the initial editorial revision; fresh Safari/device review is still recommended.
+
+## December 27 portrait and palette comparison
+- Both Midnight Navy and Slate Blue production builds passed.
+- Chromium checks at 1440, 1024, 820, 390 and 320px widths passed with no horizontal overflow or runtime errors. Portrait widths were 330, 330, 294, 280 and 280px respectively; résumé remained accessible.
+- Automated axe-core WCAG 2 A/AA and 2.1 AA: zero violations on both palettes at desktop and mobile widths.
+- Visually inspected both desktop hero presentations and Slate Blue mobile. Physical-device and Safari review remains recommended.

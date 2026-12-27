@@ -61,7 +61,7 @@ h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(65px, 8.2vw, 
 .primary-link:hover { background: #294a70; }
 .text-link { font-size: 14px; color: var(--accent); font-weight: 600; display: inline-block; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; padding-block: 10px; }
 .text-link:hover { color: var(--ink); }
-.portrait { align-self: center; }
+.portrait { align-self: center; justify-self: end; width: min(100%, 330px); }
 .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 .portrait figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 14px; color: var(--muted); font-size: 12px; margin-top: 11px; }
 .portrait figcaption a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
@@ -165,7 +165,7 @@ details[open] > summary .detail-mark::before { content: '−'; }
   h1 { font-size: clamp(59px, 13vw, 90px); }
   .hero-role { font-size: 20px; margin-top: 8px; }
   .hero-actions { margin-top: 23px; }
-  .portrait { max-width: 400px; width: 100%; }
+  .portrait { max-width: 280px; width: 100%; justify-self: center; }
   .portrait img { aspect-ratio: 1.12; object-position: center 43%; }
   .facts { grid-template-columns: 1fr 1fr; gap: 23px; margin-top: 38px; }
   .section { padding-block: 60px; }
