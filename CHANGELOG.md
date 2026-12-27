@@ -1,5 +1,9 @@
 # Changelog
 
+## Hybrid palette comparison preview
+- Combined Midnight Navy primary actions and contact, warm ivory background, slate blue project outcomes and secondary links, and a mist-blue biography section.
+- Preserved the smaller portrait, layouts, content and résumé; original two comparison branches remain unchanged.
+
 ## Redesign v2.1 — portrait refinement (December 2026)
 - Reduced the desktop portrait maximum width to 330px and mobile to 280px, keeping the original image and responsive behavior.
 

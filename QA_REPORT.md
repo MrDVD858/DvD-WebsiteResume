@@ -36,3 +36,9 @@ Automated axe-core WCAG 2 A/AA and WCAG 2.1 AA checks returned zero violations a
 - Chromium checks at 1440, 1024, 820, 390 and 320px widths passed with no horizontal overflow or runtime errors. Portrait widths were 330, 330, 294, 280 and 280px respectively; résumé remained accessible.
 - Automated axe-core WCAG 2 A/AA and 2.1 AA: zero violations on both palettes at desktop and mobile widths.
 - Visually inspected both desktop hero presentations and Slate Blue mobile. Physical-device and Safari review remains recommended.
+
+## Hybrid palette comparison
+- TypeScript/Vite production build passed.
+- Chromium checks at 1440, 1024, 820, 390 and 320px passed: no overflow or runtime errors, portrait widths unchanged, PDF response successful.
+- Automated axe-core WCAG 2 A/AA and 2.1 AA: zero violations at 1440px and 390px.
+- Desktop hero screenshot inspected. Safari and physical-device review remain recommended.
