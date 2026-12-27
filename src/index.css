@@ -133,7 +133,7 @@ section[tabindex]:focus, #expertise:focus, main:focus { outline: none; }
 }
 .leadership-statement {
   color: var(--navy); font: 500 clamp(45px, 4.55vw, 72px)/1.105 var(--serif);
-  letter-spacing: -.018em; max-width: 17.5ch;
+  letter-spacing: -.018em; max-width: 21ch;
 }
 .leadership-statement em {
   font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-synthesis: none; font-weight: 400;
