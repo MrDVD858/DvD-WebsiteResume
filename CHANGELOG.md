@@ -1,5 +1,10 @@
 # Changelog
 
+## Résumé brand preview (December 2026)
+- Recolored the public PDF headings and links in midnight navy and rules in champagne without altering the two-page wording or layout.
+- Added a PDF permissions password to restrict editing while allowing opening, printing and text extraction. This is a convenience restriction, not tamper-proof protection.
+- Kept the production résumé unchanged pending review.
+
 ## v3 Phase 6 polish (December 2026)
 - Refined the executive hero, mobile spacing, portrait balance, champagne accent and primary work action.
 - Revised leadership and project copy using existing verified experience, while preserving the résumé and original portrait.
